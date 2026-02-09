@@ -16,6 +16,11 @@ You can check them out at:
   <li><a href="https://github.com/djblackberry64/djblackberry64-resource-bunker">Resource collection</a></li>
 </ul>
 
+If you want some insights from me on different topics you can check out my blog at:
+<ul>
+  <li><a href="https://djblackberry64.github.io/djblackberry64-blog/">My personal blog</a></li>
+</ul>
+
 ## My current deep dives (either in school or in private lol)
 
 I'm currently deep into open source, learning how to learn, Java development and working with MkDocs. Any tips for these or related topics are always welcome!
