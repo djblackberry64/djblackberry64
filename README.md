@@ -2,7 +2,7 @@
 
 ## Hi there 👋
 
-Hi I'm a junior developer learning different areas in programming(and other areas), picking up resources along the way, and writing/structuring resource references, cheat sheets and mini courses along my journey.
+Hi I'm a junior developer learning different things in programming (and other areas), picking up resources along the way, and writing/structuring resource references, cheat sheets and mini courses along my journey.
 
 ## What I'm currently working on
 
