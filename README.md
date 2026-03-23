@@ -49,6 +49,11 @@ He/Him are my pronouns.
 ## Fun fact
 
 Your body's cells get replaced fully at least once in an average life span. Ship of Theseus: "Are you the same if every part of you was replaced?" ;)
+
+## 📬 Contact
+
+Feel free to reach out:
+- Email: djblackberry64contribute@gmail.com
 <!--
 **djblackberry64/djblackberry64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
