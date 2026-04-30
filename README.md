@@ -33,6 +33,11 @@ I would sincerely appreciate if you could pay the resource collection and or the
 
 The course and resource collection if something's unclear. You can also give feedback for additions and improvements.
 
+## Achievements
+
+### 🏆 Hack Club Milestones
+- **Spring 2026:** Flavortown - Project Programming Fundamentals Curriculum (Earned ESP32 Kit & Merch)
+
 ## How to reach me
 
 You can reach out to me/get updates through the following channels:
