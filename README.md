@@ -12,7 +12,7 @@ The next thing I'm working on is my resource collection. It's basically a collec
 
 You can check them out at:
 <ul>
-  <li><a href="https://github.com/djblackberry64/djblackberry64-curriculum">Beginner programming course</a></li>
+  <li><a href="https://djblackberry64.github.io/programming-fundamentals-course/">Beginner programming course</a></li>
   <li><a href="https://github.com/djblackberry64/djblackberry64-resource-bunker">Resource collection</a></li>
 </ul>
 
