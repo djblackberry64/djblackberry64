@@ -18,7 +18,7 @@ You can check them out at:
 
 If you want some insights from me on different topics you can check out my blog at:
 <ul>
-  <li><a href="https://djblackberry64.github.io/djblackberry64-blog/">My personal blog</a></li>
+  <li><a href="https://djblackberry64.github.io/">My personal blog</a></li>
 </ul>
 
 ## My current deep dives (either in school or in private lol)
