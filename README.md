@@ -47,9 +47,6 @@ You can reach out to me/get updates through the following channels:
   <li><a href="https://ko-fi.com/djblackberry64">Ko-fi where you can support me financially and explore my online catalogue of digital media</a></li>
 </ul>
 
-## Pronouns
-
-He/Him are my pronouns.
 
 ## Fun fact
 
